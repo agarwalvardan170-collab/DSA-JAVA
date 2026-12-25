@@ -30,7 +30,7 @@ public class Main {
      // Subsequent character(0-9,_,$)
 
 
-    //      int abc1 = 5;
+    //  int abc1 = 5;
     // int ABC_ =6;
     // int s$ = 4;
     // System.out.println(abc1);
